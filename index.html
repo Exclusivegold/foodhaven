@@ -25,7 +25,8 @@ h1 em{font-style:normal;color:var(--green)}
 .search{display:flex;background:#fff;border-radius:999px;padding:6px;box-shadow:0 8px 30px #0001;max-width:520px}
 .search input{flex:1;border:0;outline:0;padding:0 20px;font-size:16px;background:none}
 .art{position:relative;height:420px}
-.circle{position:absolute;inset:20px;background:var(--green);border-radius:50%;display:grid;place-items:center;font-size:160px}
+.circle{position:absolute;inset:20px;background:var(--green);border-radius:50%;overflow:hidden;border:8px solid var(--green)}
+.circle img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
 .chip{position:absolute;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 10px 30px #0002;font-weight:600;font-size:14px}
 .c1{top:30px;left:0}.c2{bottom:50px;right:0}.c3{top:150px;right:-10px;background:var(--lime)}
 .stats{display:flex;justify-content:space-around;padding:50px 0;text-align:center}
@@ -82,7 +83,7 @@ footer .logo{color:var(--lime)}footer .logo span{color:#fff}
 <form class="search" onsubmit="event.preventDefault();alert('Searching FoodHaven near: '+this.q.value)">
 <input name="q" placeholder="Enter your delivery address"><button class="btn">Find food</button></form>
 </div>
-<div class="art"><div class="circle">🍛</div>
+<div class="art"><div class="circle"><img src="https://djooauicyplraemfkgqn.supabase.co/storage/v1/object/public/assets/food.jpg" alt="Crispy fries and chicken platter"></div>
 <div class="chip c1">🛵 Rider on the way</div><div class="chip c2">⭐ 4.9 · Top rated</div><div class="chip c3">⏱ 25 min</div></div>
 </div></div>
 
