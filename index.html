@@ -131,6 +131,10 @@ footer .logo{color:var(--lime)}footer .logo span{color:#fff}
 @media(max-width:1000px){.rgrid{grid-template-columns:repeat(2,1fr)}.perks{grid-template-columns:repeat(2,1fr)}.plans{grid-template-columns:1fr}.plan.pop{transform:none}.mem{padding:46px 24px}.mem h2{font-size:34px}}
 @media(max-width:560px){.rgrid{grid-template-columns:1fr}}
 .hi{font-weight:600}
+#membership{display:none}
+.view-mem #membership{display:block}
+.view-mem .home{display:none}
+.back{display:inline-block;margin-bottom:18px;font-weight:600;color:var(--green)}
 </style>
 </head>
 <body>
@@ -139,7 +143,7 @@ footer .logo{color:var(--lime)}footer .logo span{color:#fff}
 <ul><li><a href="#how">How it works</a></li><li><a href="#restaurants">Restaurants</a></li><li><a href="#membership">Haven Membership</a></li><li><a href="#partner">Partner</a></li><li><a href="#">Help</a></li></ul>
 <div class="auth" id="auth-out"><a class="login" href="#" data-open="login"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Log in</a><a class="btn" href="#" data-open="signup"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6M18 8v8M14 12h8"/></svg>Sign up</a></div><div class="auth" id="auth-in" style="display:none"><span class="hi" id="who"></span><a class="btn" href="#" id="logout">Log out</a></div></nav></header>
 
-<div class="hero"><div class="wrap">
+<div class="hero home"><div class="wrap">
 <div>
 <h1>Your favourite meals, <em>delivered</em> to your door.</h1>
 <p>Order from the best restaurants and kitchens around you. Fresh, hot and at your doorstep in minutes.</p>
@@ -150,25 +154,25 @@ footer .logo{color:var(--lime)}footer .logo span{color:#fff}
 <div class="chip c1">🛵 Rider on the way</div><div class="chip c2">⭐ 4.9 · Top rated</div><div class="chip c3">⏱ 25 min</div></div>
 </div></div>
 
-<div class="wrap stats">
+<div class="wrap stats home">
 <div><b>500+</b>Partner restaurants</div><div><b>50k+</b>Happy customers</div><div><b>25 min</b>Avg. delivery</div><div><b>24/7</b>Support</div></div>
 
-<section><div class="wrap"><h2>What are you craving?</h2><p class="sub">Browse by category.</p>
+<section class="home"><div class="wrap"><h2>What are you craving?</h2><p class="sub">Browse by category.</p>
 <div class="cats"><div class="cat"><i><img src="https://djooauicyplraemfkgqn.supabase.co/storage/v1/object/public/assets/rice.jpg" alt="rice"></i>Rice</div><div class="cat"><i><img src="https://djooauicyplraemfkgqn.supabase.co/storage/v1/object/public/assets/burger.jpg" alt="burger"></i>Burgers</div><div class="cat"><i><img src="https://djooauicyplraemfkgqn.supabase.co/storage/v1/object/public/assets/pizza.jpg" alt="pizza"></i>Pizza</div><div class="cat"><i><img src="https://djooauicyplraemfkgqn.supabase.co/storage/v1/object/public/assets/chicken.jpg" alt="chicken"></i>Chicken</div><div class="cat"><i><img src="https://djooauicyplraemfkgqn.supabase.co/storage/v1/object/public/assets/salad.jpg" alt="salad"></i>Healthy</div><div class="cat"><i><img src="https://djooauicyplraemfkgqn.supabase.co/storage/v1/object/public/assets/dessert.jpg" alt="dessert"></i>Desserts</div></div></div></section>
 
-<section id="how" style="padding-top:0"><div class="wrap"><h2>Order in three steps</h2><p class="sub">Simple, quick and reliable.</p>
+<section id="how" class="home" style="padding-top:0"><div class="wrap"><h2>Order in three steps</h2><p class="sub">Simple, quick and reliable.</p>
 <div class="steps">
 <div class="step"><div class="n">1</div><h3>Choose a restaurant</h3><p>Explore menus from kitchens near you.</p></div>
 <div class="step"><div class="n">2</div><h3>Place your order</h3><p>Pick your meals and pay securely.</p></div>
 <div class="step"><div class="n">3</div><h3>Enjoy delivery</h3><p>Track your rider live until it arrives.</p></div></div></div></section>
 
-<section id="restaurants" style="padding-top:0"><div class="wrap"><h2>Restaurants in Lagos</h2><p class="sub">Pick your craving, choose a restaurant, and order in a few taps.</p>
+<section id="restaurants" class="home" style="padding-top:0"><div class="wrap"><h2>Restaurants in Lagos</h2><p class="sub">Pick your craving, choose a restaurant, and order in a few taps.</p>
 <div class="tools"><input id="rq" placeholder="Search restaurants, areas or dishes (e.g. Lekki, amala, shawarma)"></div>
 <div class="chips" id="chips"></div>
 <div class="rgrid" id="rgrid"></div>
 <div class="more"><button class="btn out" id="more">Show more restaurants</button></div></div></section>
 
-<section id="membership" style="padding-top:0"><div class="wrap"><div class="mem">
+<section id="membership" style="padding-top:30px"><div class="wrap"><a href="#" class="back" id="backhome">← Back to home</a><div class="mem">
 <span class="eyebrow">Partner &amp; Rewards</span>
 <h2>Haven Membership</h2>
 <p class="lead">Eat more, pay less. Join Haven Membership for free delivery, member-only deals and priority support from Lagos' favourite kitchens.</p>
@@ -185,7 +189,7 @@ footer .logo{color:var(--lime)}footer .logo span{color:#fff}
 <div class="note">Cancel anytime. You need a FoodHaven account to join — log in or sign up first.</div>
 </div></div></section>
 
-<section id="partner" style="padding-top:0"><div class="wrap"><div class="cta">
+<section id="partner" class="home" style="padding-top:0"><div class="wrap"><div class="cta">
 <div><h2>Hungry? Or want to earn?</h2><p>Download FoodHaven to order, or partner with us as a restaurant or rider.</p>
 <a class="btn alt" href="#" data-open="signup">Join FoodHaven</a><a class="btn out" href="#">Become a partner</a></div>
 <div class="big">🛵</div></div></div></section>
@@ -320,6 +324,10 @@ async function joinPlan(plan){const{data:{user}}=await sb.auth.getUser();
  if(!user){open_('login');toast('Log in or sign up to join Haven Membership');return}
  const{error}=await sb.from('memberships').upsert({user_id:user.id,plan,billing:'monthly'},{onConflict:'user_id'});
  if(error)return toast('Could not join: '+error.message);myPlan=plan;drawPlans();toast('Welcome to Haven '+plan+'!')}
+function route(){const h=location.hash;const m=h==='#membership';document.body.classList.toggle('view-mem',m);
+ if(m)window.scrollTo(0,0);else if(h&&$(h))setTimeout(()=>$(h).scrollIntoView(),0);else window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);route();
+$('#backhome').addEventListener('click',e=>{e.preventDefault();history.pushState(null,'',location.pathname);route()});
 drawChips();drawGrid();drawCart();drawPlans();
 sb.auth.onAuthStateChange((_,s)=>{render(s&&s.user);loadPlan(s&&s.user)});
 sb.auth.getSession().then(({data})=>{render(data.session&&data.session.user);loadPlan(data.session&&data.session.user)});
