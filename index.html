@@ -68,13 +68,75 @@ footer .logo{color:var(--lime)}footer .logo span{color:#fff}
 .x{position:absolute;top:14px;right:18px;background:none;border:0;font-size:26px;cursor:pointer}
 .msg{margin-top:12px;font-size:14px;min-height:18px}.msg.err{color:#c62828}.msg.ok{color:var(--green)}
 .sw{margin-top:14px;font-size:14px;text-align:center}.sw a{color:var(--green);font-weight:600;cursor:pointer}
+
+.tools{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.tools input{flex:1;min-width:240px;padding:14px 20px;border:1.5px solid #d6e6f1;border-radius:999px;font-size:16px;outline:0;background:#fff}
+.tools input:focus{border-color:var(--green)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.fc{padding:9px 18px;border-radius:999px;border:1.5px solid #d6e6f1;background:#fff;font-weight:600;font-size:14px;cursor:pointer;color:var(--dark)}
+.fc.on,.fc:hover{background:var(--green);border-color:var(--green);color:#fff}
+.rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.rc{border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 6px 24px #0c1a2614;cursor:pointer;transition:.2s;border:0;text-align:left;font:inherit;padding:0}
+.rc:hover{transform:translateY(-5px);box-shadow:0 14px 34px #0ea5e944}
+.rc .ph{position:relative;height:170px;overflow:hidden}
+.rc .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.rc .tg{position:absolute;top:10px;left:10px;background:#fff;border-radius:99px;padding:4px 12px;font-size:12px;font-weight:700;color:var(--dark)}
+.rc .rt{position:absolute;bottom:10px;right:10px;background:var(--dark);color:#fff;border-radius:99px;padding:4px 10px;font-size:12px;font-weight:700}
+.rc .bd{padding:14px 16px 16px}
+.rc h4{font-size:17px;margin-bottom:2px}
+.rc .ar{font-size:13px;color:var(--muted)}
+.rc .mt{display:flex;justify-content:space-between;margin-top:10px;font-size:13px;font-weight:600;color:var(--dark)}
+.more{text-align:center;margin-top:34px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px}
+.rm .box{max-width:620px;padding:0;overflow:hidden;max-height:90vh;display:flex;flex-direction:column}
+.rm .hd{position:relative;height:190px}.rm .hd img{width:100%;height:100%;object-fit:cover}
+.rm .hd .x{background:#fff;border-radius:50%;width:38px;height:38px;font-size:22px;line-height:1;top:14px;right:14px}
+.rm .in{padding:22px 28px;overflow:auto}
+.rm .in h3{font-size:28px}.rm .info{color:var(--muted);margin:4px 0 18px;font-size:14px}
+.mi{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0;border-top:1px solid #e3eef6}
+.mi b{display:block}.mi span{color:var(--muted);font-size:14px}
+.mi .add{padding:9px 18px;font-size:14px;width:auto;margin:0;white-space:nowrap}
+.cartbtn{position:fixed;right:24px;bottom:24px;z-index:40;background:var(--dark);color:#fff;border:0;border-radius:999px;padding:15px 24px;font-weight:700;font-size:16px;cursor:pointer;box-shadow:0 10px 30px #0c1a2655;display:none}
+.cartbtn b{background:var(--green);border-radius:99px;padding:2px 10px;margin-left:8px}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:#fff;z-index:60;box-shadow:-10px 0 40px #0004;transform:translateX(105%);transition:.3s;display:flex;flex-direction:column;padding:26px}
+.drawer.open{transform:none}
+.drawer h3{font-size:24px;margin-bottom:4px}
+.drawer .list{flex:1;overflow:auto;margin:14px 0}
+.ci{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #e3eef6;font-size:15px}
+.ci small{color:var(--muted);display:block}
+.qty{display:flex;align-items:center;gap:8px}.qty button{width:26px;height:26px;border-radius:50%;border:1.5px solid #cfe2ef;background:#fff;cursor:pointer;font-weight:700}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:19px;margin:10px 0}
+.drawer .btn{width:100%}
+.mem{background:linear-gradient(160deg,#07131d 0%,#0c2a3f 60%,#0a4a6e 100%);color:#fff;border-radius:40px;padding:70px 56px;position:relative;overflow:hidden}
+.mem:before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(#38bdf866,transparent 70%)}
+.mem .eyebrow{display:inline-block;background:#ffffff1a;border:1px solid #ffffff33;border-radius:99px;padding:6px 16px;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--lime)}
+.mem h2{color:#fff;font-size:46px;margin:16px 0 12px}
+.mem .lead{color:#c5dbea;max-width:620px;font-size:18px}
+.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:38px 0}
+.perk{background:#ffffff10;border:1px solid #ffffff20;border-radius:20px;padding:20px}
+.perk svg{margin-bottom:10px}.perk b{display:block;margin-bottom:4px}.perk span{color:#b5cfe0;font-size:14px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.plan{background:#fff;color:var(--dark);border-radius:26px;padding:30px;display:flex;flex-direction:column;position:relative}
+.plan.pop{background:linear-gradient(180deg,#e0f4ff,#fff);box-shadow:0 0 0 3px var(--green),0 20px 50px #0ea5e955;transform:translateY(-10px)}
+.plan .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--green);color:#fff;padding:5px 16px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.8px}
+.plan h3{font-size:24px}.plan .pr{font-size:40px;font-weight:800;margin:10px 0 2px}.plan .pr small{font-size:15px;color:var(--muted);font-weight:600}
+.plan .de{color:var(--muted);font-size:14px;margin-bottom:16px}
+.plan ul{list-style:none;margin-bottom:22px;flex:1}.plan li{padding:7px 0 7px 28px;position:relative;font-size:15px}
+.plan li:before{content:"";position:absolute;left:0;top:11px;width:16px;height:16px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E") center/11px no-repeat}
+.plan .btn{width:100%;text-align:center}
+.plan.cur .btn{background:#22c55e}
+.mem .note{margin-top:26px;color:#9fc0d6;font-size:14px;text-align:center}
+.mstatus{margin-top:20px;text-align:center;font-weight:700;color:var(--lime)}
+.toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:var(--dark);color:#fff;padding:14px 24px;border-radius:14px;z-index:80;font-weight:600;display:none;box-shadow:0 10px 30px #0006}
+@media(max-width:1000px){.rgrid{grid-template-columns:repeat(2,1fr)}.perks{grid-template-columns:repeat(2,1fr)}.plans{grid-template-columns:1fr}.plan.pop{transform:none}.mem{padding:46px 24px}.mem h2{font-size:34px}}
+@media(max-width:560px){.rgrid{grid-template-columns:1fr}}
 .hi{font-weight:600}
 </style>
 </head>
 <body>
 <header class="wrap"><nav>
 <a class="logo" href="#">Food<span>Haven</span></a>
-<ul><li><a href="#how">How it works</a></li><li><a href="#restaurants">Restaurants</a></li><li><a href="#partner">Partner</a></li><li><a href="#">Help</a></li></ul>
+<ul><li><a href="#how">How it works</a></li><li><a href="#restaurants">Restaurants</a></li><li><a href="#membership">Haven Membership</a></li><li><a href="#partner">Partner</a></li><li><a href="#">Help</a></li></ul>
 <div class="auth" id="auth-out"><a class="login" href="#" data-open="login"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Log in</a><a class="btn" href="#" data-open="signup"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6M18 8v8M14 12h8"/></svg>Sign up</a></div><div class="auth" id="auth-in" style="display:none"><span class="hi" id="who"></span><a class="btn" href="#" id="logout">Log out</a></div></nav></header>
 
 <div class="hero"><div class="wrap">
@@ -100,11 +162,28 @@ footer .logo{color:var(--lime)}footer .logo span{color:#fff}
 <div class="step"><div class="n">2</div><h3>Place your order</h3><p>Pick your meals and pay securely.</p></div>
 <div class="step"><div class="n">3</div><h3>Enjoy delivery</h3><p>Track your rider live until it arrives.</p></div></div></div></section>
 
-<section id="restaurants" style="padding-top:0"><div class="wrap"><h2>Popular near you</h2><p class="sub">Loved by FoodHaven customers.</p>
-<div class="rests">
-<div class="rest"><div class="img" style="background:#ffe9c7"><img src="https://djooauicyplraemfkgqn.supabase.co/storage/v1/object/public/assets/stew.jpg" alt="stew"></div><div class="b"><span class="tag">Free delivery</span><h3>Mama's Kitchen</h3><small>Local · 20–30 min</small></div></div>
-<div class="rest"><div class="img" style="background:#e2f5d3"><img src="https://djooauicyplraemfkgqn.supabase.co/storage/v1/object/public/assets/burger.jpg" alt="burger"></div><div class="b"><span class="tag">-20%</span><h3>Grill House</h3><small>Burgers · 15–25 min</small></div></div>
-<div class="rest"><div class="img" style="background:#fde0e0"><img src="https://djooauicyplraemfkgqn.supabase.co/storage/v1/object/public/assets/pizza.jpg" alt="pizza"></div><div class="b"><span class="tag">New</span><h3>Slice Society</h3><small>Pizza · 25–35 min</small></div></div></div></div></section>
+<section id="restaurants" style="padding-top:0"><div class="wrap"><h2>Restaurants in Lagos</h2><p class="sub">Pick your craving, choose a restaurant, and order in a few taps.</p>
+<div class="tools"><input id="rq" placeholder="Search restaurants, areas or dishes (e.g. Lekki, amala, shawarma)"></div>
+<div class="chips" id="chips"></div>
+<div class="rgrid" id="rgrid"></div>
+<div class="more"><button class="btn out" id="more">Show more restaurants</button></div></div></section>
+
+<section id="membership" style="padding-top:0"><div class="wrap"><div class="mem">
+<span class="eyebrow">Partner &amp; Rewards</span>
+<h2>Haven Membership</h2>
+<p class="lead">Eat more, pay less. Join Haven Membership for free delivery, member-only deals and priority support from Lagos' favourite kitchens.</p>
+<div class="perks">
+<div class="perk"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#bae6fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7zM7 19a2 2 0 100-4 2 2 0 000 4zM17 19a2 2 0 100-4 2 2 0 000 4z"/></svg><b>Free delivery</b><span>Zero delivery fees on every qualifying order.</span></div>
+<div class="perk"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#bae6fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 110-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 100-5C13 2 12 7 12 7z"/></svg><b>Member-only deals</b><span>Exclusive discounts and early access to promos.</span></div>
+<div class="perk"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#bae6fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><b>Haven Points</b><span>Earn points on every order and redeem for meals.</span></div>
+<div class="perk"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#bae6fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg><b>Priority support</b><span>Skip the queue with a dedicated support line.</span></div></div>
+<div class="plans">
+<div class="plan"><h3>Silver</h3><div class="pr">₦1,500<small> /month</small></div><div class="de">Great for occasional orders.</div><ul><li>Free delivery on 4 orders / month</li><li>5% off selected restaurants</li><li>1x Haven Points</li><li>Standard support</li></ul><button class="btn" data-plan="Silver">Join Silver</button></div>
+<div class="plan pop"><span class="badge">MOST POPULAR</span><h3>Gold</h3><div class="pr">₦3,500<small> /month</small></div><div class="de">The best value for regular foodies.</div><ul><li>Free delivery on all orders</li><li>10% off selected restaurants</li><li>2x Haven Points</li><li>Member-only weekly deals</li><li>Priority support</li></ul><button class="btn" data-plan="Gold">Join Gold</button></div>
+<div class="plan"><h3>Platinum</h3><div class="pr">₦6,500<small> /month</small></div><div class="de">For families, teams and power users.</div><ul><li>Free delivery, no minimum</li><li>15% off selected restaurants</li><li>3x Haven Points</li><li>Free monthly dessert or drink</li><li>Dedicated 24/7 concierge</li></ul><button class="btn" data-plan="Platinum">Join Platinum</button></div></div>
+<div class="mstatus" id="mstatus"></div>
+<div class="note">Cancel anytime. You need a FoodHaven account to join — log in or sign up first.</div>
+</div></div></section>
 
 <section id="partner" style="padding-top:0"><div class="wrap"><div class="cta">
 <div><h2>Hungry? Or want to earn?</h2><p>Download FoodHaven to order, or partner with us as a restaurant or rider.</p>
@@ -128,6 +207,10 @@ footer .logo{color:var(--lime)}footer .logo span{color:#fff}
 <form id="f-signup"><label>Full name</label><input name="name" required><label>Email</label><input type="email" name="email" required><label>Password</label><input type="password" name="password" required minlength="6">
 <button class="btn">Sign up</button><div class="msg"></div></form>
 <div class="sw">Already have an account? <a data-open="login">Log in</a></div></div></div>
+<div class="modal rm" id="m-rest"><div class="box"><div class="hd"><img id="rm-img" src="" alt=""><button class="x" data-close>&times;</button></div><div class="in"><h3 id="rm-name"></h3><div class="info" id="rm-info"></div><div id="rm-menu"></div></div></div></div>
+<button class="cartbtn" id="cartbtn">View order <b id="cartn">0</b></button>
+<div class="drawer" id="drawer"><h3>Your order</h3><div id="cart-from" style="color:var(--muted);font-size:14px"></div><div class="list" id="cart-list"></div><div class="tot"><span>Total</span><span id="cart-total">₦0</span></div><button class="btn" id="checkout">Place order</button><button class="btn out" style="margin-top:10px" id="closecart">Keep browsing</button></div>
+<div class="toast" id="toast"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const SUPABASE_URL='https://djooauicyplraemfkgqn.supabase.co';
@@ -159,7 +242,86 @@ $('#f-login').addEventListener('submit',async e=>{e.preventDefault();const f=e.t
  document.querySelector('.modal.open')?.classList.remove('open');f.reset();
 });
 $('#logout').addEventListener('click',async e=>{e.preventDefault();await sb.auth.signOut()});
-sb.auth.onAuthStateChange((_,s)=>render(s&&s.user));
-sb.auth.getSession().then(({data})=>render(data.session&&data.session.user));
+
+const B=SUPABASE_URL+'/storage/v1/object/public/assets/';
+const CATS={Shawarma:['shawarma',[['Chicken Shawarma',3500],['Beef Shawarma',4000],['Double Sausage Shawarma',4800],['Shawarma Platter',6500],['Zobo / Chapman',1500]]],
+Amala:['amala',[['Amala, Ewedu & Gbegiri',3000],['Amala + Assorted Meat',4500],['Pounded Yam & Egusi',4800],['Ogunfe (goat meat)',2000],['Bottle Water',500]]],
+'Jollof & Rice':['rice',[['Party Jollof Rice',2800],['Fried Rice & Chicken',4200],['Ofada Rice & Stew',4500],['Coconut Rice',3500],['Fried Plantain',1000]]],
+'Suya & Grills':['suya',[['Beef Suya (stick x5)',3000],['Chicken Suya',3800],['Ram Suya Special',5500],['Asun (spicy goat)',4500],['Suya Wrap',3500]]],
+Seafood:['grilledfish',[['Grilled Catfish & Plantain',8500],['Peppersoup (Catfish)',6500],['Grilled Croaker',7500],['Jumbo Prawns',9500],['Boli & Fish',4000]]],
+Pizza:['pizza',[['Pepperoni Pizza (12")',8500],['BBQ Chicken Pizza',9500],['Margherita',7000],['Suya Pizza',10000],['Garlic Bread',2500]]],
+Burgers:['burger',[['Classic Cheeseburger',5500],['Double Smash Burger',7800],['Crispy Chicken Burger',6000],['Loaded Fries',3500],['Milkshake',3000]]],
+Chicken:['chicken',[['Fried Chicken (2pcs)',4000],['Chicken & Chips',5500],['Spicy Wings (8pcs)',5200],['Chicken Bucket (8pcs)',14500],['Coleslaw',1200]]],
+'Small Chops':['smallchops',[['Small Chops Platter',6500],['Puff Puff (10pcs)',2000],['Spring Rolls & Samosa',3500],['Peppered Gizzard',3500],['Party Pack (50pcs)',38000]]],
+Pasta:['pasta',[['Creamy Chicken Pasta',6200],['Spaghetti Bolognese',5800],['Jollof Spaghetti',3800],['Seafood Pasta',8500],['Garlic Bread',2200]]],
+Breakfast:['breakfast',[['Akara & Pap',2500],['Moi Moi & Custard',2800],['Full English Breakfast',6500],['Yam & Egg Sauce',3800],['Tea / Coffee',1500]]],
+Healthy:['salad',[['Chicken Caesar Salad',5500],['Avocado Bowl',6200],['Grilled Fish Salad',7000],['Fruit Parfait',3500],['Fresh Smoothie',3000]]],
+Desserts:['dessert',[['Chocolate Cake Slice',3500],['Ice Cream Sundae',4000],['Cupcakes (box of 6)',6500],['Waffles & Ice Cream',5500],['Milkshake',3200]]],
+'Local Delicacies':['stew',[['Egusi & Pounded Yam',4800],['Efo Riro & Eba',4200],['Ogbono & Fufu',4500],['Ayamase Stew & Rice',4800],['Pepper Soup (Goat)',5000]]]};
+const R=[
+['Mama Cass Amala Joint','Surulere','Amala',4.8,25],['Iya Basirat Amala Spot','Ikeja','Amala',4.7,30],['Gbegiri Palace','Yaba','Amala',4.6,28],['Amala Sky','Lekki Phase 1','Amala',4.5,35],
+['Shawarma Republic','Lekki Phase 1','Shawarma',4.8,20],['Wrap City Lagos','Victoria Island','Shawarma',4.7,22],['Sharp Shawarma','Yaba','Shawarma',4.5,18],['Roll & Wrap','Ikeja GRA','Shawarma',4.6,24],['Shawarma Hub','Ajah','Shawarma',4.4,30],
+['Jollof Junction','Ikeja','Jollof & Rice',4.9,25],['Party Rice Kitchen','Magodo','Jollof & Rice',4.6,32],['Ofada Boy Lagos','Ikoyi','Jollof & Rice',4.7,30],['Rice & Spice','Surulere','Jollof & Rice',4.5,27],
+['Mallam Suya Stop','Lekki','Suya & Grills',4.8,20],['Bukka Grill House','Victoria Island','Suya & Grills',4.7,25],['Asun Lounge','Ikoyi','Suya & Grills',4.6,30],['Smoke & Spice','Gbagada','Suya & Grills',4.5,26],
+['Marina Fish Hut','Lagos Island','Seafood',4.7,35],['Catfish Republic','Ajah','Seafood',4.6,38],['Ocean Basket Lagos','Lekki Phase 1','Seafood',4.5,40],
+['Slice Society','Victoria Island','Pizza',4.7,28],['Crust & Co','Lekki','Pizza',4.6,30],['Pizza Haven','Ikeja','Pizza',4.4,32],
+['Grill House','Ikoyi','Burgers',4.8,22],['Smash Lagos','Yaba','Burgers',4.7,20],['Burger Bros','Ajah','Burgers',4.5,28],
+['Crispy Crown Chicken','Maryland','Chicken',4.6,22],['Wing Kingdom','Lekki','Chicken',4.7,25],['Golden Fry','Surulere','Chicken',4.4,24],
+['Party Platter Lagos','Ikeja','Small Chops',4.8,35],['Chops & More','Victoria Island','Small Chops',4.6,32],
+['Pasta Lane','Ikoyi','Pasta',4.6,30],['Spaghetti Social','Lekki','Pasta',4.5,28],
+['Morning Table','Yaba','Breakfast',4.7,20],['Akara Boss','Ojota','Breakfast',4.6,18],
+['Green Bowl Lagos','Victoria Island','Healthy',4.8,25],['Fresh & Fit Kitchen','Lekki','Healthy',4.6,28],
+['Sweet Tooth Bakery','Ikeja GRA','Desserts',4.8,25],['Cone Zone','Lekki','Desserts',4.5,22],['Cake Lagos','Surulere','Desserts',4.7,35],
+["Mama's Kitchen",'Festac','Local Delicacies',4.9,28],['Iya Eba Special','Mushin','Local Delicacies',4.6,30],['Naija Pot','Ikeja','Local Delicacies',4.7,32]
+].map((r,i)=>({id:i,name:r[0],area:r[1],cat:r[2],rating:r[3],mins:r[4],fee:[0,300,500,700][i%4],img:CATS[r[2]][0]}));
+const naira=n=>'₦'+n.toLocaleString('en-NG');
+let filter='All',query='',shown=12,cart=[],cartRest=null;
+const catList=['All',...Object.keys(CATS)];
+function drawChips(){$('#chips').innerHTML=catList.map(c=>`<button class="fc ${c===filter?'on':''}" data-cat="${c}">${c}</button>`).join('')}
+function list(){const q=query.toLowerCase();return R.filter(r=>(filter==='All'||r.cat===filter)&&(!q||(r.name+r.area+r.cat+CATS[r.cat][1].map(m=>m[0]).join(' ')).toLowerCase().includes(q)))}
+function drawGrid(){const l=list();$('#rgrid').innerHTML=l.slice(0,shown).map(r=>`<button class="rc" data-id="${r.id}"><div class="ph"><img loading="lazy" src="${B}${r.img}.jpg" alt="${r.name}"><span class="tg">${r.cat}</span><span class="rt">★ ${r.rating}</span></div><div class="bd"><h4>${r.name}</h4><div class="ar">📍 ${r.area}, Lagos</div><div class="mt"><span>⏱ ${r.mins} min</span><span>${r.fee?'Delivery '+naira(r.fee):'Free delivery'}</span></div></div></button>`).join('')||'<div class="empty">No restaurants found. Try another search.</div>';
+ $('#more').style.display=l.length>shown?'inline-block':'none'}
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2600)}
+function menuOf(r){const f=0.9+(r.id%5)*0.05;return CATS[r.cat][1].map(m=>[m[0],Math.round(m[1]*f/100)*100])}
+function openRest(id){const r=R[id];$('#rm-img').src=B+r.img+'.jpg';$('#rm-name').textContent=r.name;
+ $('#rm-info').textContent=`★ ${r.rating} · ${r.cat} · ${r.area}, Lagos · ${r.mins} min · ${r.fee?'Delivery '+naira(r.fee):'Free delivery'}`;
+ $('#rm-menu').innerHTML=menuOf(r).map((m,i)=>`<div class="mi"><div><b>${m[0]}</b><span>${naira(m[1])}</span></div><button class="btn add" data-r="${id}" data-i="${i}">Add</button></div>`).join('');
+ open_('rest')}
+function drawCart(){const n=cart.reduce((a,c)=>a+c.q,0),t=cart.reduce((a,c)=>a+c.q*c.p,0);
+ $('#cartn').textContent=n;$('#cartbtn').style.display=n?'block':'none';
+ $('#cart-total').textContent=naira(t);$('#cart-from').textContent=cartRest?'From '+cartRest.name:'';
+ $('#cart-list').innerHTML=cart.map((c,i)=>`<div class="ci"><div>${c.n}<small>${naira(c.p)}</small></div><div class="qty"><button data-q="-1" data-i="${i}">−</button>${c.q}<button data-q="1" data-i="${i}">+</button></div></div>`).join('')||'<p style="color:var(--muted)">Your cart is empty.</p>';
+ if(!n)$('#drawer').classList.remove('open')}
+document.addEventListener('click',async e=>{
+ const c=e.target.closest('[data-cat]');if(c){filter=c.dataset.cat;shown=12;drawChips();drawGrid();return}
+ const rc=e.target.closest('.rc');if(rc){openRest(+rc.dataset.id);return}
+ const ad=e.target.closest('.add');if(ad){const r=R[+ad.dataset.r],m=menuOf(r)[+ad.dataset.i];
+  if(cartRest&&cartRest.id!==r.id&&cart.length){if(!confirm('Your cart has items from '+cartRest.name+'. Start a new order from '+r.name+'?'))return;cart=[]}
+  cartRest=r;const x=cart.find(i=>i.n===m[0]);x?x.q++:cart.push({n:m[0],p:m[1],q:1});drawCart();toast(m[0]+' added');return}
+ const q=e.target.closest('[data-q]');if(q){const it=cart[+q.dataset.i];it.q+=+q.dataset.q;if(it.q<1)cart.splice(+q.dataset.i,1);drawCart();return}
+ if(e.target.closest('#cartbtn')){document.querySelectorAll('.modal').forEach(m=>m.classList.remove('open'));$('#drawer').classList.add('open')}
+ if(e.target.closest('#closecart'))$('#drawer').classList.remove('open');
+ const pl=e.target.closest('[data-plan]');if(pl)joinPlan(pl.dataset.plan);
+});
+$('#more').addEventListener('click',()=>{shown+=12;drawGrid()});
+$('#rq').addEventListener('input',e=>{query=e.target.value;shown=12;drawGrid()});
+$('#checkout').addEventListener('click',async()=>{
+ const{data:{user}}=await sb.auth.getUser();
+ if(!user){$('#drawer').classList.remove('open');open_('login');toast('Please log in to place your order');return}
+ const total=cart.reduce((a,c)=>a+c.q*c.p,0);
+ const{error}=await sb.from('orders').insert({user_id:user.id,restaurant:cartRest.name,items:cart,total});
+ if(error)return toast('Could not place order: '+error.message);
+ cart=[];cartRest=null;drawCart();$('#drawer').classList.remove('open');toast('Order placed! Your food is on the way 🛵')});
+let myPlan=null;
+function drawPlans(){document.querySelectorAll('.plan').forEach(p=>{const b=p.querySelector('[data-plan]'),on=b.dataset.plan===myPlan;p.classList.toggle('cur',on);b.textContent=on?'✓ Your plan':(myPlan?'Switch to ':'Join ')+b.dataset.plan});
+ $('#mstatus').textContent=myPlan?'You are a Haven '+myPlan+' member 🎉':''}
+async function loadPlan(user){myPlan=null;if(user){const{data}=await sb.from('memberships').select('plan').eq('user_id',user.id).maybeSingle();myPlan=data?data.plan:null}drawPlans()}
+async function joinPlan(plan){const{data:{user}}=await sb.auth.getUser();
+ if(!user){open_('login');toast('Log in or sign up to join Haven Membership');return}
+ const{error}=await sb.from('memberships').upsert({user_id:user.id,plan,billing:'monthly'},{onConflict:'user_id'});
+ if(error)return toast('Could not join: '+error.message);myPlan=plan;drawPlans();toast('Welcome to Haven '+plan+'!')}
+drawChips();drawGrid();drawCart();drawPlans();
+sb.auth.onAuthStateChange((_,s)=>{render(s&&s.user);loadPlan(s&&s.user)});
+sb.auth.getSession().then(({data})=>{render(data.session&&data.session.user);loadPlan(data.session&&data.session.user)});
 </script>
 </body></html>
