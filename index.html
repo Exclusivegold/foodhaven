@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FoodHaven – Food delivery, fast</title>
+<style>
+:root{--green:#0b6b3a;--dark:#0e1a13;--lime:#c8f169;--cream:#f7f5ee;--muted:#5d6b62}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--dark);background:#fff;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-weight:800;font-size:26px;color:var(--green)}.logo span{color:var(--dark)}
+nav ul{display:flex;gap:28px;list-style:none;font-weight:500}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:600;background:var(--dark);color:#fff;border:0;cursor:pointer;font-size:16px}
+.btn.alt{background:var(--lime);color:var(--dark)}
+.btn.out{background:transparent;color:var(--dark);border:2px solid var(--dark)}
+.hero{background:var(--cream);border-radius:0 0 40px 40px;padding:70px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+h1{font-size:60px;line-height:1.05;letter-spacing:-1.5px}
+h1 em{font-style:normal;color:var(--green)}
+.hero p{margin:20px 0 28px;font-size:19px;color:var(--muted);max-width:480px}
+.search{display:flex;background:#fff;border-radius:999px;padding:6px;box-shadow:0 8px 30px #0001;max-width:520px}
+.search input{flex:1;border:0;outline:0;padding:0 20px;font-size:16px;background:none}
+.art{position:relative;height:420px}
+.circle{position:absolute;inset:20px;background:var(--green);border-radius:50%;display:grid;place-items:center;font-size:160px}
+.chip{position:absolute;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 10px 30px #0002;font-weight:600;font-size:14px}
+.c1{top:30px;left:0}.c2{bottom:50px;right:0}.c3{top:150px;right:-10px;background:var(--lime)}
+.stats{display:flex;justify-content:space-around;padding:50px 0;text-align:center}
+.stats b{font-size:38px;display:block;color:var(--green)}
+section{padding:70px 0}
+h2{font-size:40px;letter-spacing:-1px;margin-bottom:10px}
+.sub{color:var(--muted);margin-bottom:36px}
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.cat{background:var(--cream);border-radius:20px;padding:24px 10px;text-align:center;font-weight:600}
+.cat i{display:block;font-style:normal;font-size:44px;margin-bottom:8px}
+.steps,.rests{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{padding:30px;border-radius:24px;background:var(--cream)}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:16px}
+.step h3{margin-bottom:6px}.step p{color:var(--muted)}
+.rest{border:1px solid #e6e6e0;border-radius:24px;overflow:hidden}
+.rest .img{height:150px;display:grid;place-items:center;font-size:70px}
+.rest div.b{padding:18px}.rest small{color:var(--muted)}
+.rest .tag{float:right;background:var(--lime);padding:2px 10px;border-radius:99px;font-size:13px;font-weight:600}
+.cta{background:var(--green);color:#fff;border-radius:36px;padding:60px;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+.cta p{opacity:.85;margin:10px 0 24px}
+.cta .btn{margin-right:10px}.cta .out{color:#fff;border-color:#fff}
+.cta .big{font-size:140px;text-align:center}
+footer{background:var(--dark);color:#cfd8d2;margin-top:70px;padding:56px 0 30px}
+footer .g{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;margin-bottom:12px}footer li{list-style:none;margin-bottom:8px}
+footer .logo{color:var(--lime)}footer .logo span{color:#fff}
+.copy{border-top:1px solid #ffffff22;margin-top:36px;padding-top:20px;font-size:14px}
+@media(max-width:800px){.hero .wrap,.cta,footer .g,.steps,.rests{grid-template-columns:1fr}.cats{grid-template-columns:repeat(3,1fr)}h1{font-size:42px}nav ul{display:none}.art{height:320px}.stats{flex-wrap:wrap;gap:20px}}
+</style>
+</head>
+<body>
+<header class="wrap"><nav>
+<a class="logo" href="#">Food<span>Haven</span></a>
+<ul><li><a href="#how">How it works</a></li><li><a href="#restaurants">Restaurants</a></li><li><a href="#partner">Partner</a></li><li><a href="#">Help</a></li></ul>
+<a class="btn" href="#">Get the app</a></nav></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<h1>Your favourite meals, <em>delivered</em> to your door.</h1>
+<p>Order from the best restaurants and kitchens around you. Fresh, hot and at your doorstep in minutes.</p>
+<form class="search" onsubmit="event.preventDefault();alert('Searching FoodHaven near: '+this.q.value)">
+<input name="q" placeholder="Enter your delivery address"><button class="btn">Find food</button></form>
+</div>
+<div class="art"><div class="circle">🍛</div>
+<div class="chip c1">🛵 Rider on the way</div><div class="chip c2">⭐ 4.9 · Top rated</div><div class="chip c3">⏱ 25 min</div></div>
+</div></div>
+
+<div class="wrap stats">
+<div><b>500+</b>Partner restaurants</div><div><b>50k+</b>Happy customers</div><div><b>25 min</b>Avg. delivery</div><div><b>24/7</b>Support</div></div>
+
+<section><div class="wrap"><h2>What are you craving?</h2><p class="sub">Browse by category.</p>
+<div class="cats"><div class="cat"><i>🍚</i>Rice</div><div class="cat"><i>🍔</i>Burgers</div><div class="cat"><i>🍕</i>Pizza</div><div class="cat"><i>🍗</i>Chicken</div><div class="cat"><i>🥗</i>Healthy</div><div class="cat"><i>🍰</i>Desserts</div></div></div></section>
+
+<section id="how" style="padding-top:0"><div class="wrap"><h2>Order in three steps</h2><p class="sub">Simple, quick and reliable.</p>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Choose a restaurant</h3><p>Explore menus from kitchens near you.</p></div>
+<div class="step"><div class="n">2</div><h3>Place your order</h3><p>Pick your meals and pay securely.</p></div>
+<div class="step"><div class="n">3</div><h3>Enjoy delivery</h3><p>Track your rider live until it arrives.</p></div></div></div></section>
+
+<section id="restaurants" style="padding-top:0"><div class="wrap"><h2>Popular near you</h2><p class="sub">Loved by FoodHaven customers.</p>
+<div class="rests">
+<div class="rest"><div class="img" style="background:#ffe9c7">🍲</div><div class="b"><span class="tag">Free delivery</span><h3>Mama's Kitchen</h3><small>Local · 20–30 min</small></div></div>
+<div class="rest"><div class="img" style="background:#e2f5d3">🍔</div><div class="b"><span class="tag">-20%</span><h3>Grill House</h3><small>Burgers · 15–25 min</small></div></div>
+<div class="rest"><div class="img" style="background:#fde0e0">🍕</div><div class="b"><span class="tag">New</span><h3>Slice Society</h3><small>Pizza · 25–35 min</small></div></div></div></div></section>
+
+<section id="partner" style="padding-top:0"><div class="wrap"><div class="cta">
+<div><h2>Hungry? Or want to earn?</h2><p>Download FoodHaven to order, or partner with us as a restaurant or rider.</p>
+<a class="btn alt" href="#">Download app</a><a class="btn out" href="#">Become a partner</a></div>
+<div class="big">🛵</div></div></div></section>
+
+<footer><div class="wrap"><div class="g">
+<div><a class="logo" href="#">Food<span>Haven</span></a><p style="margin-top:10px;max-width:260px">Great food, delivered fast.</p></div>
+<div><h4>Company</h4><ul><li>About</li><li>Careers</li><li>Blog</li></ul></div>
+<div><h4>Partners</h4><ul><li>Restaurants</li><li>Riders</li><li>Businesses</li></ul></div>
+<div><h4>Support</h4><ul><li>Help center</li><li>Contact</li><li>Privacy</li></ul></div></div>
+<div class="copy">© 2026 FoodHaven. All rights reserved.</div></div></footer>
+</body></html>
