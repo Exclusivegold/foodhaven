@@ -217,8 +217,9 @@ footer .logo{color:var(--lime)}footer .logo span{color:#fff}
 <div class="toast" id="toast"></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-const SUPABASE_URL='https://djooauicyplraemfkgqn.supabase.co';
-const SUPABASE_KEY='sb_publishable_hW3-iu6ELqjGt7b1iXH4TQ_WnNnC4d3';
+const SUPABASE_URL='https://yhylstqjturkbboqeftq.supabase.co';
+const SUPABASE_KEY='sb_publishable_uKD-SABWOD7cYJFvg0sOLw_JyalsiX7';
+const ASSETS_URL='https://djooauicyplraemfkgqn.supabase.co';
 const sb=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 const $=s=>document.querySelector(s);
 function open_(n){document.querySelectorAll('.modal').forEach(m=>m.classList.remove('open'));$('#m-'+n).classList.add('open')}
@@ -247,7 +248,7 @@ $('#f-login').addEventListener('submit',async e=>{e.preventDefault();const f=e.t
 });
 $('#logout').addEventListener('click',async e=>{e.preventDefault();await sb.auth.signOut()});
 
-const B=SUPABASE_URL+'/storage/v1/object/public/assets/';
+const B=ASSETS_URL+'/storage/v1/object/public/assets/';
 const CATS={Shawarma:['shawarma',[['Chicken Shawarma',3500],['Beef Shawarma',4000],['Double Sausage Shawarma',4800],['Shawarma Platter',6500],['Zobo / Chapman',1500]]],
 Amala:['amala',[['Amala, Ewedu & Gbegiri',3000],['Amala + Assorted Meat',4500],['Pounded Yam & Egusi',4800],['Ogunfe (goat meat)',2000],['Bottle Water',500]]],
 'Jollof & Rice':['rice',[['Party Jollof Rice',2800],['Fried Rice & Chicken',4200],['Ofada Rice & Stew',4500],['Coconut Rice',3500],['Fried Plantain',1000]]],

@@ -1,6 +1,6 @@
 const B='https://djooauicyplraemfkgqn.supabase.co/storage/v1/object/public/assets/';
 const CATS={Shawarma:['shawarma',[['Chicken Shawarma',3500],['Beef Shawarma',4000],['Double Sausage Shawarma',4800],['Shawarma Platter',6500],['Zobo / Chapman',1500]]],
-Amala:['amala',[['Amala, Ewedu & Gbegiri',3000],['Amala + Assorted Meat',4500],['Pounded Yam & Egusi',4800],['Ogunfe (goat meat)',2000],['Bottle Water',500]]],
+'Fried Rice':['friedrice',[['Fried Rice & Chicken',4200],['Fried Rice & Beef',4800],['Fried Rice & Turkey',5800],['Shrimp Fried Rice',6500],['Fried Plantain (Dodo)',1000]]],
 'Jollof & Rice':['rice',[['Party Jollof Rice',2800],['Fried Rice & Chicken',4200],['Ofada Rice & Stew',4500],['Coconut Rice',3500],['Fried Plantain',1000]]],
 'Suya & Grills':['suya',[['Beef Suya (stick x5)',3000],['Chicken Suya',3800],['Ram Suya Special',5500],['Asun (spicy goat)',4500],['Suya Wrap',3500]]],
 Seafood:['grilledfish',[['Grilled Catfish & Plantain',8500],['Peppersoup (Catfish)',6500],['Grilled Croaker',7500],['Jumbo Prawns',9500],['Boli & Fish',4000]]],
@@ -14,7 +14,7 @@ Healthy:['salad',[['Chicken Caesar Salad',5500],['Avocado Bowl',6200],['Grilled 
 Desserts:['dessert',[['Chocolate Cake Slice',3500],['Ice Cream Sundae',4000],['Cupcakes (box of 6)',6500],['Waffles & Ice Cream',5500],['Milkshake',3200]]],
 'Local Delicacies':['stew',[['Egusi & Pounded Yam',4800],['Efo Riro & Eba',4200],['Ogbono & Fufu',4500],['Ayamase Stew & Rice',4800],['Pepper Soup (Goat)',5000]]]};
 const R=[
-['Mama Cass Amala Joint','Surulere','Amala',4.8,25],['Iya Basirat Amala Spot','Ikeja','Amala',4.7,30],['Gbegiri Palace','Yaba','Amala',4.6,28],['Amala Sky','Lekki Phase 1','Amala',4.5,35],
+['Fry Rice Republic','Surulere','Fried Rice',4.8,25],['Wok & Dodo','Ikeja','Fried Rice',4.7,30],['Golden Grain Kitchen','Yaba','Fried Rice',4.6,28],['Rice Haven Lekki','Lekki Phase 1','Fried Rice',4.5,35],
 ['Shawarma Republic','Lekki Phase 1','Shawarma',4.8,20],['Wrap City Lagos','Victoria Island','Shawarma',4.7,22],['Sharp Shawarma','Yaba','Shawarma',4.5,18],['Roll & Wrap','Ikeja GRA','Shawarma',4.6,24],['Shawarma Hub','Ajah','Shawarma',4.4,30],
 ['Jollof Junction','Ikeja','Jollof & Rice',4.9,25],['Party Rice Kitchen','Magodo','Jollof & Rice',4.6,32],['Ofada Boy Lagos','Ikoyi','Jollof & Rice',4.7,30],['Rice & Spice','Surulere','Jollof & Rice',4.5,27],
 ['Mallam Suya Stop','Lekki','Suya & Grills',4.8,20],['Bukka Grill House','Victoria Island','Suya & Grills',4.7,25],['Asun Lounge','Ikoyi','Suya & Grills',4.6,30],['Smoke & Spice','Gbagada','Suya & Grills',4.5,26],
